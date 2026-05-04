@@ -12,18 +12,23 @@
 
 
 // Task 6.
+let e3 = 3;
+let f3 = 'Hello';
+document.querySelector('.out-6').textContent = e3 + f3;
 
 
 // Task 7.
 
 
 // Task 8.
-
-function t8() {    
-    
+let inputIn = document.querySelector('.i-8');
+let button = document.querySelector('.b-8');
+let output = document.querySelector('.out-8');
+button.onclick = function t8() { 
+    let val = inputIn.value;   
+    output.innerHTML = val;
 }
 
-document.querySelector('.b-8').onclick = t8;
 
 // Task 9.
 
@@ -51,9 +56,10 @@ function t11() {
 document.querySelector('.b-11').onclick = t11;
 
 // Task 12.
-
+let lastName = document.querySelector('.i-12-1').value;
+let firstName = document.querySelector('.i-12-2').value;
 function t12() {
-    
+    document.querySelector('.out-12').textContent = `Hello ${lastName} ${firstName}`;
 }
 
 
